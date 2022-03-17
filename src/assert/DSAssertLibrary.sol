@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-/// @title DSS Test
+/// @title ds-test/assert-library
 
 pragma solidity ^0.8.0;
 
