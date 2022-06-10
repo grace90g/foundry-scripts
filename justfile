@@ -1,15 +1,13 @@
 #!/usr/bin/env just --justfile
 # @title Foundry Justfile
-# @version: 0.4.1
+# @version: 0.4.2
 # @license Apache-2.0 OR MIT
 # @see {@link https://github.com/sambacha/foundry-scripts}
 
 bt := '0'
 export RUST_BACKTRACE := bt
-
 et := 'ethers=trace'
 export RUST_LOG := et
-
 log := "warn"
 export JUST_LOG := log
 
@@ -21,9 +19,9 @@ tl:
 
 sl:
     forge snapshot --list
-    
+
 dumpbuild:
-  ETHERS_SOLC_LOG=in=in.json,out=out.json;  forge build --force
+    ETHERS_SOLC_LOG=in=in.json,out=out.json;  forge build --force
 
 # load .env file
 
@@ -151,7 +149,4 @@ _timer:
 # mode: makefile
 # End:
 # vim: set ft=make :
-# Make sure this script ends with code 0
-:
-
 # vi: set ts=4 sw=4 noet :
